@@ -3,9 +3,9 @@
   "name": "xiaoyi233",
   "followers": 4,
   "following": 6,
-  "publicRepos": 9,
-  "stars": 6,
-  "contributions": 38,
+  "publicRepos": 11,
+  "stars": 8,
+  "contributions": 46,
   "years": 5,
   "languages": {
     "Go": 4234152,
@@ -14,10 +14,12 @@
     "CSS": 155243,
     "HTML": 33132,
     "Python": 32109,
-    "Shell": 22596,
+    "Shell": 23138,
+    "C": 15090,
     "PLpgSQL": 3024,
     "Dockerfile": 1591,
     "VBScript": 1259,
+    "Makefile": 1044,
     "Batchfile": 799
   },
   "weeks": [
@@ -73,6 +75,6 @@
     6,
     0,
     0,
-    0
+    8
   ]
 }
