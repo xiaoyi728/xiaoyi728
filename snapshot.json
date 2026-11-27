@@ -1,11 +1,11 @@
 {
   "login": "xiaoyi728",
   "name": "xiaoyi233",
-  "followers": 4,
+  "followers": 3,
   "following": 6,
-  "publicRepos": 11,
+  "publicRepos": 12,
   "stars": 8,
-  "contributions": 46,
+  "contributions": 48,
   "years": 5,
   "languages": {
     "Go": 4234152,
@@ -75,6 +75,6 @@
     6,
     0,
     0,
-    8
+    10
   ]
 }
